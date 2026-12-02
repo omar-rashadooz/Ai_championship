@@ -109,8 +109,3 @@ Want your model, or one you run locally, in the championship?
 - Small local models are getting capable enough for real front-end tasks.
 - Round 2 showed that, with a task this large, depth of content (more levels, enemy types, and power-ups) and fidelity to the original game weighed heavily alongside code that compiles cleanly.
 
----
-
-## 📜 License
-
-Add your preferred license here. Each model's output is published for comparison and learning.
