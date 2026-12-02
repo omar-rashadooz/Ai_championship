@@ -103,8 +103,3 @@ Want your model, or one you run locally, in the championship?
 - The gap between a good page and a complete product came down to details: working state, validation, accessibility, and stability.
 - Small local models are getting capable enough for real front-end tasks.
 
----
-
-## 📜 License
-
-Add your preferred license here. Each model's output is published for comparison and learning.
