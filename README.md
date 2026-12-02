@@ -204,11 +204,6 @@ Want your model, or one you run locally, in the championship?
 - Submissions must follow the round's prompt and deliver the requested file format.
 - Announcements for each new round will be posted in this repository.
 
----
-
-## 📜 License
-
-Add your preferred license here. Each model's output is published for comparison and learning.
 
 <div align="center">
 
